@@ -19,9 +19,9 @@ except Exception:  # pragma: no cover
 # ----------------------------------------------------------------------------
 # Configuration
 # ----------------------------------------------------------------------------
-XAI_BASE_URL = "https://api.x.ai/v1"
-PRIMARY_MODEL = "grok-3-mini"      # change here if xAI renames/retires a model
-FALLBACK_MODEL = "grok-3"          # used automatically if the first model fails
+XAI_BASE_URL = "https://api.groq.com/openai/v1"
+PRIMARY_MODEL = "llama-3.3-70b-versatile"      # change here if xAI renames/retires a model       # change here if xAI renames/retires a model
+FALLBACK_MODEL = "llama-3.1-8b-instant"     # used automatically if the first model fails         # used automatically if the first model fails
 MODELS_TO_TRY = [PRIMARY_MODEL, FALLBACK_MODEL]
 KEY_NAMES = ["GROK_API_KEY", "XAI_API_KEY"]
 MAX_INPUT_CHARS = 4000
